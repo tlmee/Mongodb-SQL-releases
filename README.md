@@ -1,11 +1,11 @@
-# mdbSQL — Releases
+# HybridQL Studio — Releases
 
 Download page for **mdbSQL**, a modern Compass-style desktop client for PostgreSQL, MySQL,
 MariaDB, SQLite, SQL Server and Oracle.
 
 ## Download
 
-Get the latest version from **[Releases](https://github.com/tlmee/mongodb-sql-releases/releases/latest)**:
+Get the latest version from **[Releases](https://github.com/tlmee/Mongodb-SQL-releases/releases)**:
 
 | File | Use |
 | --- | --- |
